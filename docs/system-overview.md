@@ -128,7 +128,6 @@ MySQL stores the task records and their lifecycle state.
 
 The live queue remains in memory because:
 - it keeps dispatch logic simple
-- it is enough for the assignment scope
 - the durable task state still survives restarts
 
 ## Configuration
