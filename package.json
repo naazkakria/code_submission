@@ -1,0 +1,16 @@
+{
+  "name": "nuvertos-task-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql2": "^3.14.4"
+  }
+}
