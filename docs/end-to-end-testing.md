@@ -48,7 +48,7 @@ Expected:
 { "ok": true }
 ```
 
-### Seed data
+### Seed (sample) data
 
 ```bash
 curl -X POST http://localhost:3000/tasks/seed \

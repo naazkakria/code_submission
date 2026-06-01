@@ -18,7 +18,7 @@ export class TaskEngine {
   }
 
   start() {
-    // Kick off dispatching and keep SSE connections alive with heartbeats.
+    //  dispatching and keep SSE connections alive with heartbeats.
     void this.dispatch();
     this.heartbeatTimer = setInterval(() => this.sseHub.heartbeat(), 15_000);
   }
